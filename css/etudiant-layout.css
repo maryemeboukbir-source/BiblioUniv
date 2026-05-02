@@ -1,0 +1,18 @@
+.etu-wrap { padding-top: 120px; padding-bottom: 60px; }
+.etu-head h1 { font-family: var(--font-display); font-size: 2rem; margin-bottom: .4rem; }
+.etu-head p { color: var(--text-muted); margin-bottom: 1.2rem; }
+.etu-alert { border: 1px solid var(--border); border-radius: 10px; padding: .8rem 1rem; margin-bottom: 1rem; }
+.etu-alert.ok { border-color: rgba(107,191,122,.4); color: #9de5aa; background: rgba(107,191,122,.08); }
+.etu-alert.err { border-color: rgba(224,112,112,.4); color: #ffb3b3; background: rgba(224,112,112,.08); }
+.etu-grid { display: grid; gap: 1rem; }
+.etu-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 1rem; }
+.etu-btn { display:inline-block; padding:.55rem .9rem; border:1px solid var(--border); border-radius:8px; font-size:.82rem; }
+.etu-btn.primary { background: var(--gold); color: #120d07; border-color: var(--gold); font-weight: 700; }
+.etu-btn.danger { border-color: rgba(224,112,112,.4); color:#ffb3b3; }
+.etu-muted { color: var(--text-muted); }
+.etu-table-wrap { overflow-x: auto; }
+.etu-table { width: 100%; border-collapse: collapse; }
+.etu-table th, .etu-table td { padding: .75rem; border-bottom: 1px solid var(--border); text-align: left; font-size: .9rem; }
+.etu-pill { display:inline-block; padding:.18rem .5rem; border-radius:999px; font-size:.72rem; }
+.etu-pill.ok { background: rgba(107,191,122,.13); color: #9de5aa; }
+.etu-pill.no { background: rgba(224,112,112,.13); color: #ffb3b3; }

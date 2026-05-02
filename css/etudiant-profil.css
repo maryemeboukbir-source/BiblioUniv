@@ -1,0 +1,35 @@
+.etu-profile-wrap { display: grid; gap: 1.1rem; max-width: 900px; }
+.etu-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.1rem;
+}
+.etu-panel h2 {
+  margin: 0 0 .9rem;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--gold);
+}
+.etu-info-table { width: 100%; border-collapse: collapse; }
+.etu-info-table th, .etu-info-table td {
+  padding: .7rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+.etu-info-table th { width: 220px; color: var(--text-muted); font-weight: 500; }
+.etu-info-table tr:last-child th, .etu-info-table tr:last-child td { border-bottom: none; }
+.etu-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; }
+.etu-form-grid .full { grid-column: 1 / -1; }
+.etu-label { display: block; margin-bottom: .4rem; color: var(--text-muted); font-size: .84rem; }
+.etu-input {
+  width: 100%;
+  background: #24180d;
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  border-radius: 10px;
+  padding: .7rem .8rem;
+}
+.etu-input:focus { outline: none; border-color: var(--gold); }
+.etu-logout-inline { margin-left: .5rem; }
+@media (max-width: 768px) { .etu-form-grid { grid-template-columns: 1fr; } }

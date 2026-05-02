@@ -1,0 +1,23 @@
+.fav-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+.fav-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: .9rem;
+  transition: .2s ease;
+}
+.fav-card:hover { transform: translateY(-3px); border-color: var(--border-hover); }
+.fav-cover {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: .75rem;
+  display: block;
+}
+.fav-card-title { font-family: var(--font-display); }
+.fav-card-actions { display: flex; gap: .45rem; flex-wrap: wrap; margin-top: .6rem; }
